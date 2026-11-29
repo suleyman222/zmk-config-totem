@@ -5,11 +5,17 @@
  */
 
 #include <dt-bindings/zmk/matrix_transform.h>
+#include "totem-layouts.dtsi"
+
+&totem_layout {
+    transform = <&default_transform>;
+    kscan = <&kscan0>;
+};
 
 / {
     chosen {
         zmk,kscan = &kscan0;
-        zmk,matrix_transform = &default_transform;
+        zmk,physical-layout = &totem_layout;
     };
 
     default_transform: keymap_transform_0 {

@@ -1,0 +1,56 @@
+/*
+ * Physical layout for the TOTEM, used by ZMK Studio to draw the keyboard.
+ * Key positions/rotations taken from the TOTEM 0.3 KiCad PCB (1u = 18 mm).
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+#include <physical_layouts.dtsi>
+
+/ {
+    totem_layout: totem_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "TOTEM";
+
+        keys  //                     w   h    x    y     rot   rx   ry
+            = <&key_physical_attrs 100 94   83  156 (-1000)  133  203>  /* SWL1 */
+            , <&key_physical_attrs 100 94  195   70  (-400)  245  117>  /* SWL2 */
+            , <&key_physical_attrs 100 94  310   13       0  360   60>  /* SWL3 */
+            , <&key_physical_attrs 100 94  410   60       0  460  107>  /* SWL4 */
+            , <&key_physical_attrs 100 94  510   75       0  560  122>  /* SWL5 */
+            , <&key_physical_attrs 100 94  830   75       0  880  122>  /* SWR5 */
+            , <&key_physical_attrs 100 94  930   60       0  980  107>  /* SWR4 */
+            , <&key_physical_attrs 100 94 1030   13       0 1080   60>  /* SWR3 */
+            , <&key_physical_attrs 100 94 1144   70     400 1194  117>  /* SWR2 */
+            , <&key_physical_attrs 100 94 1257  157    1000 1307  204>  /* SWR1 */
+            , <&key_physical_attrs 100 94  100  250 (-1000)  150  297>  /* SWL6 */
+            , <&key_physical_attrs 100 94  202  164  (-400)  252  211>  /* SWL7 */
+            , <&key_physical_attrs 100 94  310  107       0  360  154>  /* SWL8 */
+            , <&key_physical_attrs 100 94  410  154       0  460  201>  /* SWL9 */
+            , <&key_physical_attrs 100 94  510  169       0  560  216>  /* SWL10 */
+            , <&key_physical_attrs 100 94  830  170       0  880  217>  /* SWR10 */
+            , <&key_physical_attrs 100 94  930  154       0  980  201>  /* SWR9 */
+            , <&key_physical_attrs 100 94 1030  107       0 1080  154>  /* SWR8 */
+            , <&key_physical_attrs 100 94 1137  164     400 1187  211>  /* SWR7 */
+            , <&key_physical_attrs 100 94 1240  250    1000 1290  297>  /* SWR6 */
+            , <&key_physical_attrs 100 94   10  318 (-1000)   60  365>  /* SWL16 */
+            , <&key_physical_attrs 100 94  116  343 (-1000)  166  390>  /* SWL11 */
+            , <&key_physical_attrs 100 94  209  259  (-400)  259  306>  /* SWL12 */
+            , <&key_physical_attrs 100 94  310  202       0  360  249>  /* SWL13 */
+            , <&key_physical_attrs 100 94  410  249       0  460  296>  /* SWL14 */
+            , <&key_physical_attrs 100 94  510  264       0  560  311>  /* SWL15 */
+            , <&key_physical_attrs 100 94  830  264       0  880  311>  /* SWR15 */
+            , <&key_physical_attrs 100 94  930  249       0  980  296>  /* SWR14 */
+            , <&key_physical_attrs 100 94 1030  202       0 1080  249>  /* SWR13 */
+            , <&key_physical_attrs 100 94 1131  259     400 1181  306>  /* SWR12 */
+            , <&key_physical_attrs 100 94 1224  343    1000 1274  390>  /* SWR11 */
+            , <&key_physical_attrs 100 94 1330  318    1000 1380  365>  /* SWR16 */
+            , <&key_physical_attrs 100 94  382  364       0  432  411>  /* SWL17 */
+            , <&key_physical_attrs 100 94  493  379    1500  543  426>  /* SWL18 */
+            , <&key_physical_attrs 100 94  595  422    3000  645  469>  /* SWL19 */
+            , <&key_physical_attrs 100 94  745  422 (-3000)  795  469>  /* SWR19 */
+            , <&key_physical_attrs 100 94  847  379 (-1500)  897  426>  /* SWR18 */
+            , <&key_physical_attrs 100 94  958  364       0 1008  411>  /* SWR17 */
+            ;
+    };
+};

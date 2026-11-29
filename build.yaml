@@ -1,6 +1,12 @@
+# Builds firmware for both TOTEM halves on GitHub Actions.
+# ZMK Studio is enabled on the left (central) half only, as ZMK recommends.
 include:
-  - board: xiao_ble
+  - board: seeeduino_xiao_ble
     shield: totem_left
-  - board: xiao_ble
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+  - board: seeeduino_xiao_ble
     shield: totem_right
-# there is no settingsreset (needed) for the XIAO
+  # Flash this to a half to wipe its stored Bluetooth pairings if they get stuck.
+  - board: seeeduino_xiao_ble
+    shield: settings_reset
